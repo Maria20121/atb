@@ -4,53 +4,55 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header class="header">
-        <div class="header__block">
-            <nav class="navbar md:navbar-expand bg-1 fg-2">
-                <div class="container-fluid">
-                  <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
-                  </button>
-                  <dialog class="drawer drawer-end" id="navbarTogglerDemo01" aria-labelledby="navbarTogglerDemo01Label">
-                    <div class="drawer-header">
-                      <h5 class="drawer-title" id="navbarTogglerDemo01Label">Hidden brand</h5>
-                      <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-                    </div>
-                    <div class="drawer-body">
-                      <a class="navbar-brand" href="#">Hidden brand</a>
-                      <ul class="navbar-nav me-auto mb-2 md:mb-0">
-                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">Link</a></li>
-                        <li class="nav-item"><a class="nav-link disabled" aria-disabled="true">Disabled</a></li>
-                      </ul>
-                      <form class="d-flex" role="search">
-                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-                        <button class="btn-outline theme-success" type="submit">Search</button>
-                      </form>
-                    </div>
-                  </dialog>
-                </div>
-              </nav>
-            <nav class="nav nav__container">
-                <a href="" class="logo">
-                  <img src="img/logo.webp" alt="" class="logo__img">
-                </a>
-                <ul class="menu">
-                  <li class="menu__list"><a href="" class="menu__link">Головна</a></li>
-                  <li class="menu__list"><a href="#store" class="menu__link">Магазин</a></li>
-                </ul>
-            </nav>
+      <dialog class="drawer drawer-top" id="navbarToggleExternalContent" data-bs-theme="dark" aria-labelledby="navbarToggleExternalContentLabel">
+        <div class="drawer-header">
+          <h5 class="drawer-title" id="navbarToggleExternalContentLabel">Collapsed content</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
         </div>
+        <div class="drawer-body">
+          <span class="fg-2">Toggleable via the navbar toggler.</span>
+        </div>
+      </dialog>
+      <nav class="navbar bg-body" data-bs-theme="dark">
+        <div class="container-fluid"> 
+          <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+        <a href="" class="logo">
+          <img src="img/logo.webp" alt="" class="logo__img">
+        </a>
+        <div>
+          <form action="" class="contact-form">
+            <input class="btn-outline theme-secondary" placeholder="Я шукаю">
+            <button type="button" class="btn-outline theme-secondary"><i class="fa-solid fa-hashtag"></i>Каталог товарів</button>
+          </form>
+        </div>
+        <div class="btn-toolbar" role="toolbar" aria-label="Toolbar with button groups">
+          <div class="btn-group" role="group" aria-label="First group">
+            <button type="button" class="btn-outline theme-secondary"><i class="fa-solid fa-fire"></i>Акція</button>
+            <button type="button" class="btn-outline theme-secondary"><i class="fa-solid fa-book"></i>Газета</button>
+            <button type="button" class="btn-outline theme-secondary"><i class="fa-solid fa-location-dot"></i>Обрати спосіб доставки</button>
+            <button type="button" class="btn-outline theme-secondary"><i class="fa-regular fa-circle-user"></i>Мій кабінет</button>
+            <button type="button" class="btn-outline theme-secondary"><i class="fa-regular fa-heart"></i></button>
+            <button type="button" class="btn-outline theme-secondary"><i class="fa-solid fa-cart-shopping"></i></button>
+          </div>     
+        </div>
+        
         <span id="store"></span>
     </header>
 
     <main>
-
+      
     </main>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <footer>
 
     </footer>
