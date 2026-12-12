@@ -6,3 +6,131 @@ header{
 main{
     background-color:white;
 }
+
+body {
+    background: #f0dec0;
+}
+
+footer{
+    background: #3e3f43;
+}
+
+.catalog{
+    background: red;
+    color: white;
+}
+
+.product-block {
+    background: #fff;
+    min-height: 666px;
+    padding: 40px 50px;
+    position: relative;
+}
+
+.star {
+    position: absolute;
+    left: 0;
+    top: 0;
+    background: #65bd38;
+    color: white;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    padding: 25px 12px;
+    font-weight: bold;
+}
+
+.old-price {
+    color: #999;
+    font-size: 40px;
+    text-decoration: line-through;
+    margin-top: 65px;
+}
+
+.price {
+    color: #f53b32;
+    font-size: 75px;
+}
+
+.price sap {
+    font-size: 32px;
+}
+
+.percent {
+    background: #f53b32;
+    color: white;
+    padding: 10px;
+    font-size: 23px;
+    border-radius: 4px;
+}
+
+.buy-btn {
+    background: #65bd38;
+    color: white;
+    border-radius: 40px;
+    padding: 20px;
+    width: 300px;
+    font-size: 18px;
+}
+
+.buy-btn:hover {
+    background: #52a92a;
+    color: white;
+}
+
+.product-image{
+    width:200px;
+    height:200px;
+    display: block;
+}
+
+.card{
+    display: flex;
+}
+
+.email {
+    background: #2f3138 ;
+    padding: 43px;
+    max-width: 1200px;
+    text-align: center;
+    margin: 43px auto;
+    display: block;
+    justify-content: left;
+}
+
+.email-button {
+    width: 130px;
+    height: 50px;
+    background: #000;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 120%;
+    text-align: center;
+    color: #fff;
+    padding: 0;
+}
+
+.email-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+    height: 50px;
+    margin: 0 auto;
+}
+
+.email-adress {
+    padding: 23px;
+    width: 270px;
+    height: 50px;
+    background-color: #d3e9ff;
+    color: white;
+}
+
+.email-text{
+    color: white;
+}
+
+.subscribe{
+    
+}
+

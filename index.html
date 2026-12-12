@@ -32,7 +32,7 @@
         <div>
           <form action="" class="contact-form">
             <input class="btn-outline theme-secondary" placeholder="Я шукаю">
-            <button type="button" class="btn-outline theme-secondary"><i class="fa-solid fa-hashtag"></i>Каталог товарів</button>
+            <button type="button" class="catalog btn-outline theme-secondary"><i class="  fa-solid fa-hashtag"></i>Каталог товарів</button>
           </form>
         </div>
         <div class="btn-toolbar" role="toolbar" aria-label="Toolbar with button groups">
@@ -50,11 +50,127 @@
     </header>
 
     <main>
+      <div id="carouselExampleDark" class="carousel carousel-overlay slide" data-bs-theme="dark">
+        <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="10000">
+            <img src="img/banner1.png" class="d-block w-100 rounded-5" alt="...">
+          </div>
+          <div class="carousel-item" data-bs-interval="2000">
+            <img src="img/banner2.png" class="d-block w-100 rounded-5" alt="">
+          </div>
+          <div class="carousel-item">
+            <img src="img/banner3.png" class="d-block w-100 rounded-5" alt="...">
+          </div>
+          <div class="carousel-item " data-bs-interval="10000">
+            <img src="img/banner4.png" class="d-block w-100 rounded-5" alt="...">
+          </div>
+          <div class="carousel-item" data-bs-interval="2000">
+            <img src="img/banner5.png" class="d-block w-100 rounded-5" alt="">
+          </div>
+          <div class="carousel-item">
+            <img src="img/banner6.jpg" class="d-block w-100 rounded-5" alt="...">
+          </div>
+          <div class="carousel-item " data-bs-interval="10000">
+            <img src="img/banner7.png" class="d-block w-100 rounded-5" alt="...">
+          </div>
+          <div class="carousel-item" data-bs-interval="2000">
+            <img src="img/banner8.jpg" class="d-block w-100 rounded-5" alt="">
+          </div>
+          <div class="carousel-item">
+            <img src="img/banner9.png" class="d-block w-100 rounded-5" alt="...">
+          </div>
+        </div>
+        <div class="carousel-overlay-controls">
+          <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+            <span class="carousel-icon-prev" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+          <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+            <span class="carousel-icon-next" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+      <div id="carouselExampleFade" class="carousel carousel-fade">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="container-fluid main-section">
+              <div class="row g-0">
+          
+        <div class="col-lg-5 col-md-12">
+          <div class="product-block">
+            <div>
+              <p class="star">★Товари зі знижкою</p>
+            </div>
+            <div class="ps-4">
+              <h4 >
+                Паста зубна 100 мл Lacalut Aktiv Herbal
+                Захист від пародонтиту к/уп
+              </h4>
+              <p class="mt-4">Дія акції до: 15.12</p>
+              <div class="old-price">158.90</div>
+              <div class="d-flex align-items-center flex-wrap gap-2">
+                <div class="price">
+                  91.<sup>90</sup>
+                </div>
+                  <h6 class="percent">-42%</h6>
+              </div>
+              <p class="ms-5">грн/шт</p>
+              <div class="row align-items-center mt-3">
+              <div class="col-md-7">
+                <button class="buy-btn">Купити 🛒</button>
+              </div>
+            <div class="col-md-5 mt-3 mt-md-0">
+            <img src="img/catalog1.jpg"class="product-image" alt="">
+            </div>
+          </div>
+          </div>
+          <div class="carousel-item">
+            <img src="..." class="d-block w-100 rounded-5" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="..." class="d-block w-100 rounded-5" alt="...">
+          </div>
+        </div>
+        <div>
+          <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+            <span class="carousel-icon-prev" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+            <span class="carousel-icon-next" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+
       
+
+
+
+
+
+
+      
+
     </main>
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <footer>
+        <div class="subscribe">
+          <div class="email">
+            <h4 class="email-text"><i class="fa-regular fa-envelope"></i>Підпишіться на розсилку</h4>
+            <form action="" class="email-form">
+              <input  class="email-adress" placeholder="Введіть свій e-mail">
+              <button class="email-button">Підписатися</button>
+          </form>
+          </div>
 
+        </div>
     </footer>
 </body>
 </html>
